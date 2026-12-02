@@ -227,6 +227,11 @@ class NearMissTests(unittest.TestCase):
         ]:
             self.assertIn("body-heartbeat", ids(analyze(text)), text)
 
+    def test_heartbeat_noun(self):
+        self.assertNotIn("body-heartbeat", ids(analyze("The drummer kept a steady heartbeat rhythm.")))
+        for text in ["Her heartbeat quickened.", "His heartbeat stuttered."]:
+            self.assertIn("body-heartbeat", ids(analyze(text)), text)
+
     def test_uniquely_him_near_misses(self):
         for text in [
             "She had something of her own to say.",
