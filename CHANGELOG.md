@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `body-heartbeat` now also catches "blood roared in her ears", "his pulse hammered against his ribs" and similar ear, temple, rib and throat forms. Medical and wound uses stay clean. Rule count unchanged at 99.
+- Tests: near-miss and positive cases for the blood and pulse forms.
 - `body-heartbeat` now also catches noun forms like "her heartbeat quickened" and "his heartbeat stuttered". Rule count unchanged at 99.
 - Tests: positive and near-miss cases for the heartbeat noun forms.
 

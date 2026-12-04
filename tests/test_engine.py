@@ -160,6 +160,21 @@ class NearMissTests(unittest.TestCase):
         ]:
             self.assertIn("llm-intricate-labyrinth", ids(analyze(text)), text)
 
+    def test_heartbeat_blood_in_ears(self):
+        for text in [
+            "The pulse in the vein was easy to find.",
+            "The blood rushed from the wound onto the floor.",
+            "Her pulse was steady at seventy beats a minute.",
+        ]:
+            self.assertNotIn("body-heartbeat", ids(analyze(text)), text)
+        for text in [
+            "Blood roared in her ears.",
+            "Blood pounded through his temples.",
+            "His pulse hammered against his ribs.",
+            "Her pulse throbbed in her throat.",
+        ]:
+            self.assertIn("body-heartbeat", ids(analyze(text)), text)
+
     def test_jaw_muscle_verbs(self):
         for text in [
             "A muscle cramp seized his calf.",
