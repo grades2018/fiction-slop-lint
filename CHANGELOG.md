@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 (2026-12-05)
 
 - `body-heartbeat` now also catches "blood roared in her ears", "his pulse hammered against his ribs" and similar ear, temple, rib and throat forms. Medical and wound uses stay clean. Rule count unchanged at 99.
 - Tests: near-miss and positive cases for the blood and pulse forms.
