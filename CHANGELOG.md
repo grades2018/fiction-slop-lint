@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `body-breath-caught` now also catches "drew in a sudden breath", "pulled in a sharp breath" and similar forms. Drawing maps or cards stays clean. Rule count unchanged at 99.
+
 ## 0.2.1 (2026-12-05)
 
 - `body-heartbeat` now also catches "blood roared in her ears", "his pulse hammered against his ribs" and similar ear, temple, rib and throat forms. Medical and wound uses stay clean. Rule count unchanged at 99.

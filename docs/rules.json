@@ -731,14 +731,15 @@
    "message": "Breath catching or hitching.",
    "patterns": [
     "\\b(?:breath|breathing) (?:caught|hitched|stilled|stuttered|quickened|hung|stopped)\\b",
-    "\\bsucked in a (?:sharp )?breath\\b",
+    "\\b(?:sucked|drew|pulled|dragged) (?:in )?an? (?:sharp |sudden |quick |shaky |ragged )?(?:breath|gasp)\\b",
     "\\bbreath caught in (?:her|his|their|my) throat\\b",
     "\\bgasped? (?:sharply|softly)\\b",
     "\\bsharp intake of breath\\b"
    ],
    "examples": [
     "Her breath caught.",
-    "He sucked in a sharp breath."
+    "He sucked in a sharp breath.",
+    "She drew in a sudden breath."
    ],
    "suggestion": "Vary or cut."
   },

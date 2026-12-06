@@ -429,3 +429,11 @@ class CorpusTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BreathDrawTests(unittest.TestCase):
+    def test_drew_breath_forms(self):
+        for text in ["She drew in a sudden breath.", "He pulled in a sharp breath."]:
+            self.assertIn("body-breath-caught", ids(analyze(text)), text)
+        for text in ["He drew a map of the coast.", "She drew a card from the deck."]:
+            self.assertNotIn("body-breath-caught", ids(analyze(text)), text)
