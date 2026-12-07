@@ -437,3 +437,9 @@ class BreathDrawTests(unittest.TestCase):
             self.assertIn("body-breath-caught", ids(analyze(text)), text)
         for text in ["He drew a map of the coast.", "She drew a card from the deck."]:
             self.assertNotIn("body-breath-caught", ids(analyze(text)), text)
+
+
+class BreathCameTests(unittest.TestCase):
+    def test_breath_came_in_gasps(self):
+        self.assertIn("body-breath-caught", ids(analyze("Her breath came in short gasps.")))
+        self.assertNotIn("body-breath-caught", ids(analyze("The sea breath came in with the tide.")))

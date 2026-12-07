@@ -734,12 +734,14 @@
     "\\b(?:sucked|drew|pulled|dragged) (?:in )?an? (?:sharp |sudden |quick |shaky |ragged )?(?:breath|gasp)\\b",
     "\\bbreath caught in (?:her|his|their|my) throat\\b",
     "\\bgasped? (?:sharply|softly)\\b",
-    "\\bsharp intake of breath\\b"
+    "\\bsharp intake of breath\\b",
+    "\\b(?:her|his|their|my) breath (?:came|was coming|came out) in (?:short |shallow |quick |ragged )(?:gasps|pants|bursts)\\b"
    ],
    "examples": [
     "Her breath caught.",
     "He sucked in a sharp breath.",
-    "She drew in a sudden breath."
+    "She drew in a sudden breath.",
+    "Her breath came in short gasps."
    ],
    "suggestion": "Vary or cut."
   },

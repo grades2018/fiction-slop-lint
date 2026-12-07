@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `body-breath-caught` now also catches "her breath came in short gasps" and similar short, shallow, quick or ragged forms. Rule count unchanged at 99.
+
 - `body-breath-caught` now also catches "drew in a sudden breath", "pulled in a sharp breath" and similar forms. Drawing maps or cards stays clean. Rule count unchanged at 99.
 
 ## 0.2.1 (2026-12-05)
