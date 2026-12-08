@@ -443,3 +443,22 @@ class BreathCameTests(unittest.TestCase):
     def test_breath_came_in_gasps(self):
         self.assertIn("body-breath-caught", ids(analyze("Her breath came in short gasps.")))
         self.assertNotIn("body-breath-caught", ids(analyze("The sea breath came in with the tide.")))
+
+
+class BrowSubjectTests(unittest.TestCase):
+    def test_subject_first_brow_forms(self):
+        for text in [
+            "Her brow furrowed.",
+            "His brow creased.",
+            "Her brows drew together.",
+            "Her brows were furrowed.",
+            "Their brows knitted.",
+        ]:
+            self.assertIn("body-eyes-gesture", ids(analyze(text)), text)
+        for text in [
+            "The farmer furrowed the field.",
+            "Rain filled the furrow.",
+            "His brow was smooth.",
+            "She knitted a scarf.",
+        ]:
+            self.assertNotIn("body-eyes-gesture", ids(analyze(text)), text)

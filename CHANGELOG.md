@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `body-eyes-gesture` now also catches subject-first brow forms like "her brow furrowed", "his brow creased" and "her brows drew together". Field furrows and a smooth brow stay clean. Rule count unchanged at 99.
+
 - `body-breath-caught` now also catches "her breath came in short gasps" and similar short, shallow, quick or ragged forms. Rule count unchanged at 99.
 
 - `body-breath-caught` now also catches "drew in a sudden breath", "pulled in a sharp breath" and similar forms. Drawing maps or cards stays clean. Rule count unchanged at 99.

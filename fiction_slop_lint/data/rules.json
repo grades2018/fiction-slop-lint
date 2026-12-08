@@ -809,11 +809,13 @@
     "\\beyes (?:narrowed|widened|flashed|darkened|softened|hardened|glazed|bore into|burned|blazed|flicked|drifted)\\b",
     "\\b(?:narrowed|rolled|arched|raised|furrowed|quirked) (?:his|her|their) (?:eyes|eyebrows?|brows?)\\b",
     "\\beyebrow (?:shot up|rose|arched|lifted)\\b",
-    "\\b(?:raised|arched|cocked|lifted) an? eyebrow\\b"
+    "\\b(?:raised|arched|cocked|lifted) an? eyebrow\\b",
+    "\\b(?:his|her|their|my) brows? (?:were |was )?(?:furrowed|creased|knotted|knitted|drew together|drawn together|pulled together)\\b"
    ],
    "examples": [
     "Her eyes narrowed.",
-    "He raised an eyebrow."
+    "He raised an eyebrow.",
+    "Her brow furrowed."
    ],
    "suggestion": "Eye gestures carry too much of the dialogue in many drafts."
   },
