@@ -879,7 +879,7 @@
    "message": "Swallowing hard, lump in the throat.",
    "patterns": [
     "\\bswallowed (?:hard|thickly|the lump|nervously|audibly)\\b",
-    "\\blump in (?:his|her|their|my) throat\\b",
+    "\\blump (?:(?:rose|formed|caught|lodged|grew|sat|stuck|rising|forming) )?(?:up )?in (?:his|her|their|my|the) throat\\b",
     "\\bthroat (?:tightened|constricted|went dry|closed|bobbed)\\b",
     "\\bmouth (?:went|was|felt|turned) dry\\b"
    ],

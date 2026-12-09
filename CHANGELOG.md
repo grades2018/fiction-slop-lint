@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `body-throat-lump` now also catches "a lump rose in her throat", "a lump formed in his throat" and similar rose, formed, caught or lodged forms. A lump of dough or sugar stays clean. Rule count unchanged at 99.
+
 - `body-eyes-gesture` now also catches subject-first brow forms like "her brow furrowed", "his brow creased" and "her brows drew together". Field furrows and a smooth brow stay clean. Rule count unchanged at 99.
 
 - `body-breath-caught` now also catches "her breath came in short gasps" and similar short, shallow, quick or ragged forms. Rule count unchanged at 99.

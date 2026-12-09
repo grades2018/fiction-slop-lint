@@ -462,3 +462,24 @@ class BrowSubjectTests(unittest.TestCase):
             "She knitted a scarf.",
         ]:
             self.assertNotIn("body-eyes-gesture", ids(analyze(text)), text)
+
+
+class ThroatLumpVerbTests(unittest.TestCase):
+    def test_lump_rose_or_formed_in_throat(self):
+        for text in [
+            "A lump rose in her throat.",
+            "A lump formed in his throat.",
+            "A lump caught in her throat.",
+            "A lump lodged in his throat.",
+            "The lump rising in her throat made it hard to speak.",
+            "A lump rose up in her throat.",
+            "He felt a lump in his throat.",
+        ]:
+            self.assertIn("body-throat-lump", ids(analyze(text)), text)
+        for text in [
+            "A lump rose in the dough.",
+            "She dropped a lump of sugar into the tea.",
+            "A lump formed in the clay.",
+            "The lump sat in the chair.",
+        ]:
+            self.assertNotIn("body-throat-lump", ids(analyze(text)), text)
