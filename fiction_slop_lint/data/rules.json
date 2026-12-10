@@ -810,7 +810,8 @@
     "\\b(?:narrowed|rolled|arched|raised|furrowed|quirked) (?:his|her|their) (?:eyes|eyebrows?|brows?)\\b",
     "\\beyebrow (?:shot up|rose|arched|lifted)\\b",
     "\\b(?:raised|arched|cocked|lifted) an? eyebrow\\b",
-    "\\b(?:his|her|their|my) brows? (?:were |was )?(?:furrowed|creased|knotted|knitted|drew together|drawn together|pulled together)\\b"
+    "\\b(?:his|her|their|my) brows? (?:were |was )?(?:furrowed|creased|knotted|knitted|drew together|drawn together|pulled together)\\b",
+    "\\beyes (?:searched|scanned|roamed|raked over|swept over) (?:his|hers|her|their|my|mine|theirs)\\b(?: (?:face|features|expression|eyes))?"
    ],
    "examples": [
     "Her eyes narrowed.",
@@ -845,7 +846,7 @@
     "\\b(?:smile|grin|smirk) (?:tugged|played|ghosted|touched|tugging|crept|spread|flickered)\\b",
     "\\bwry (?:smile|grin|smirk)\\b",
     "\\bghost of a (?:smile|grin|smirk)\\b",
-    "\\bcorners? of (?:his|her|their) (?:mouth|lips) (?:twitched|lifted|curved|quirked|turned)\\b"
+    "\\bcorners? of (?:his|her|their|my) (?:mouth|lips) (?:twitched|lifted|curved|quirked|turned|tugged|tilted|kicked|curled|crooked|pulled)\\b"
    ],
    "examples": [
     "The corner of his mouth twitched.",
@@ -1536,7 +1537,9 @@
     "\\bsomething (?:shifted|changed|stirred|flickered|passed between)\\b",
     "\\bsomething (?:unreadable|unspoken|unnamed|indefinable)\\b",
     "\\b(?:unreadable|unfathomable|inscrutable|indescribable) (?:expression|emotion|look|understanding)\\b",
-    "\\ban emotion (?:she|he|they) (?:couldn't|could not) (?:name|place|read)\\b"
+    "\\ban emotion (?:she|he|they) (?:couldn't|could not) (?:name|place|read)\\b",
+    "\\ba (?:flicker|flash|glimmer|shadow) of something\\b",
+    "\\bunspoken (?:understanding|agreement|promise|question|words?) (?:passed|hung|lingered|stretched) between\\b"
    ],
    "examples": [
     "Something shifted between them.",

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- `body-lips-smile` now also catches "the corners of her mouth tugged upward", "the corner of his mouth tilted up" and the kicked, curled and crooked forms. A tugged rug corner or a curled map corner stays clean. Rule count unchanged at 99.
+
+- `body-eyes-gesture` now also catches "his eyes searched hers", "her eyes searched his face" and the scanned, roamed, raked over and swept over forms. Searching a flat or a bag stays clean. Rule count unchanged at 99.
+
+- `telling-vague-something` now also catches "a flicker of something crossed his face", "a flash of something" and "an unspoken understanding passed between them". A flicker of candlelight, a flash of lightning and an unspoken rule stay clean. Rule count unchanged at 99.
+
 - `body-throat-lump` now also catches "a lump rose in her throat", "a lump formed in his throat" and similar rose, formed, caught or lodged forms. A lump of dough or sugar stays clean. Rule count unchanged at 99.
 
 - `body-eyes-gesture` now also catches subject-first brow forms like "her brow furrowed", "his brow creased" and "her brows drew together". Field furrows and a smooth brow stay clean. Rule count unchanged at 99.

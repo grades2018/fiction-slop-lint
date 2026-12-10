@@ -483,3 +483,49 @@ class ThroatLumpVerbTests(unittest.TestCase):
             "The lump sat in the chair.",
         ]:
             self.assertNotIn("body-throat-lump", ids(analyze(text)), text)
+
+
+class MouthCornerSearchingEyesVagueFlickerTests(unittest.TestCase):
+    def test_mouth_corner_tugged_upward(self):
+        for text in [
+            "The corners of her mouth tugged upward.",
+            "The corner of his mouth tilted up.",
+            "One corner of my mouth kicked up.",
+            "The corners of their lips curled.",
+        ]:
+            self.assertIn("body-lips-smile", ids(analyze(text)), text)
+        for text in [
+            "She tugged the corner of the rug.",
+            "The corner of the map curled in the heat.",
+        ]:
+            self.assertNotIn("body-lips-smile", ids(analyze(text)), text)
+
+    def test_eyes_searched_face(self):
+        for text in [
+            "His eyes searched hers.",
+            "Her eyes searched his face for a lie.",
+            "My eyes scanned her expression.",
+            "His eyes roamed her features.",
+        ]:
+            self.assertIn("body-eyes-gesture", ids(analyze(text)), text)
+        for text in [
+            "The police searched his flat.",
+            "She searched her bag for the keys.",
+            "His eyes were tired.",
+        ]:
+            self.assertNotIn("body-eyes-gesture", ids(analyze(text)), text)
+
+    def test_flicker_of_something_and_unspoken_understanding(self):
+        for text in [
+            "A flicker of something crossed his face.",
+            "I saw a flash of something in her eyes.",
+            "An unspoken understanding passed between them.",
+            "An unspoken question hung between us.",
+        ]:
+            self.assertIn("telling-vague-something", ids(analyze(text)), text)
+        for text in [
+            "A flicker of candlelight crossed his face.",
+            "The rule was unspoken but everyone followed it.",
+            "A flash of lightning lit the barn.",
+        ]:
+            self.assertNotIn("telling-vague-something", ids(analyze(text)), text)
