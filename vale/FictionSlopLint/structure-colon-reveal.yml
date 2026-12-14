@@ -1,0 +1,8 @@
+extends: existence
+message: "Colon followed by a dramatic reveal. Matched: %s. Check that the reveal earns the drumroll."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:one thing|one word|one name|one truth|one explanation|one reason|one answer|one option|one possibility|the truth|the answer|the reason|the problem|the catch)(?: was)?: "

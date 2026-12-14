@@ -1,0 +1,12 @@
+extends: existence
+message: "Intricate web, labyrinth, dance. Matched: %s. Say what exactly tangles."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bintricate (?:web|dance|network|maze|tapestry|patterns?)\\b"
+  - "\\blabyrinthine\\b"
+  - "\\ba labyrinth of\\b"
+  - "\\bthe labyrinths? of (?:(?:his|her|their|my|your|its|the) )?(?:mind|thoughts|memor(?:y|ies)|emotions|feelings|grief|dreams|lies|secrets|deceit|intrigue|bureaucracy|rules)\\b"
+  - "\\bweb of (?:lies|intrigue|deceit|secrets|connections)\\b"

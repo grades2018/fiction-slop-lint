@@ -1,0 +1,551 @@
+{
+  "source_rules": 99,
+  "exported": [
+    {
+      "id": "llm-testament-to",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-tapestry",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-little-did-she-know",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-eyes-sparkled",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-breath-not-know",
+      "category": "llm-phrase",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "llm-barely-whisper",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-realm-of",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-palpable-sense-of",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-symphony-of",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-myriad",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-beacon-of-hope",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-whispers-of",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-ethereal-vocab",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-mix-of-emotions",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-couldnt-help-but",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-wave-of-emotion",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-weight-of",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-exhale-breath",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-emotion-etched",
+      "category": "llm-phrase",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "llm-moral-ending",
+      "category": "llm-phrase",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "llm-maybe-just-maybe",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "llm-foreshadow-cliche",
+      "category": "llm-phrase",
+      "patterns": 7,
+      "of": 7
+    },
+    {
+      "id": "llm-stock-character-names",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-stock-place-names",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "llm-intricate-labyrinth",
+      "category": "llm-phrase",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "llm-assistant-leak",
+      "category": "llm-phrase",
+      "patterns": 9,
+      "of": 9
+    },
+    {
+      "id": "llm-meta-narration",
+      "category": "llm-phrase",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "body-heartbeat",
+      "category": "body-cliche",
+      "patterns": 7,
+      "of": 7
+    },
+    {
+      "id": "body-breath-caught",
+      "category": "body-cliche",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "body-jaw",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-knuckles-white",
+      "category": "body-cliche",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "body-eyes-gesture",
+      "category": "body-cliche",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "body-gave-a-nod",
+      "category": "body-cliche",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "body-lips-smile",
+      "category": "body-cliche",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "body-hand-hair",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-throat-lump",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-chill-goosebumps",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-tears",
+      "category": "body-cliche",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "body-tired-gestures",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-time-stopped",
+      "category": "body-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "body-voice-quality",
+      "category": "body-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "body-silence",
+      "category": "body-cliche",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "body-hung-in-air",
+      "category": "body-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "body-shoulders-tense",
+      "category": "body-cliche",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "simile-cold-as-ice",
+      "category": "simile-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "simile-animal-stock",
+      "category": "simile-cliche",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "simile-quiet-as",
+      "category": "simile-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "simile-sharp-as",
+      "category": "simile-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "simile-punch-to-gut",
+      "category": "simile-cliche",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "simile-light-shadow",
+      "category": "simile-cliche",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "simile-weather-sky",
+      "category": "simile-cliche",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "simile-stock-comparison",
+      "category": "simile-cliche",
+      "patterns": 6,
+      "of": 6
+    },
+    {
+      "id": "simile-opening-cliche",
+      "category": "simile-cliche",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "dialogue-bookisms",
+      "category": "dialogue",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "dialogue-nonspeech-tag",
+      "category": "dialogue",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "dialogue-voice-tag-tail",
+      "category": "dialogue",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "dialogue-on-the-nose",
+      "category": "dialogue",
+      "patterns": 7,
+      "of": 7
+    },
+    {
+      "id": "dialogue-air-quotes-meta",
+      "category": "dialogue",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "telling-named-emotion",
+      "category": "telling",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "telling-vague-something",
+      "category": "telling",
+      "patterns": 7,
+      "of": 7
+    },
+    {
+      "id": "telling-epiphany",
+      "category": "telling",
+      "patterns": 4,
+      "of": 4
+    },
+    {
+      "id": "summary-time-skip",
+      "category": "summary",
+      "patterns": 5,
+      "of": 5
+    },
+    {
+      "id": "summary-routine",
+      "category": "summary",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "summary-memory-flood",
+      "category": "summary",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "summary-character-label",
+      "category": "summary",
+      "patterns": 3,
+      "of": 3
+    },
+    {
+      "id": "summary-scene-opening-weather",
+      "category": "summary",
+      "patterns": 1,
+      "of": 1
+    },
+    {
+      "id": "structure-asking-narrator",
+      "category": "structure",
+      "patterns": 2,
+      "of": 2
+    },
+    {
+      "id": "structure-colon-reveal",
+      "category": "structure",
+      "patterns": 1,
+      "of": 1
+    }
+  ],
+  "partial": [
+    {
+      "id": "llm-air-thick-with",
+      "category": "llm-phrase",
+      "patterns": 1,
+      "of": 2
+    },
+    {
+      "id": "llm-ministrations-orbs",
+      "category": "llm-phrase",
+      "patterns": 6,
+      "of": 7
+    },
+    {
+      "id": "llm-uniquely-him",
+      "category": "llm-phrase",
+      "patterns": 2,
+      "of": 3
+    },
+    {
+      "id": "body-stomach",
+      "category": "body-cliche",
+      "patterns": 5,
+      "of": 6
+    },
+    {
+      "id": "body-electric-touch",
+      "category": "body-cliche",
+      "patterns": 3,
+      "of": 4
+    }
+  ],
+  "skipped": [
+    {
+      "id": "llm-shiver-down-spine",
+      "reason": "every pattern needs lookaround or backreferences"
+    },
+    {
+      "id": "llm-delve",
+      "reason": "every pattern needs lookaround or backreferences"
+    },
+    {
+      "id": "dialogue-adverb-tag",
+      "reason": "uses an exclusion pattern"
+    },
+    {
+      "id": "dialogue-ly-density",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-filter-words",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-hedging",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-intensifiers",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-suddenly",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-began-to",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "telling-rule-of-three",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "summary-backstory-markers",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "structure-em-dash-density",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "structure-ellipsis-density",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "structure-not-x-but-y",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "structure-ing-opener",
+      "reason": "density rule has no Vale equivalent"
+    },
+    {
+      "id": "rep-sentence-openers-run",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rep-sentence-opener-share",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rep-ngram-phrases",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rep-name-frequency",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rep-echo-words",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-sentence-monotony",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-paragraph-monotony",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-staccato-streak",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-long-sentence",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-one-line-paragraphs",
+      "reason": "metric rule has no Vale equivalent"
+    },
+    {
+      "id": "rhythm-punchline-endings",
+      "reason": "metric rule has no Vale equivalent"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+extends: existence
+message: "Summary time-skip phrasing in place of a scene. Matched: %s. If it matters, dramatize one moment of the period."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:over|during) the (?:next|following|coming) (?:few |several |many |couple of )?(?:days|weeks|months|years|hours)\\b"
+  - "\\bas (?:the )?(?:days|weeks|months|years) (?:passed|went by|turned into|slipped by|rolled by)\\b"
+  - "\\bin the (?:days|weeks|months|years) (?:that followed|to come|after)\\b"
+  - "\\btime (?:passed|went on|flew by|marched on)\\b"
+  - "\\b(?:days|weeks|months) (?:turned|blurred|melted) (?:in)?to (?:weeks|months|years|one another)\\b"

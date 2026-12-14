@@ -1,0 +1,9 @@
+extends: existence
+message: "Voice cracking, wavering, dropping. Matched: %s. Let the words carry the tone."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:his|her|their|my) voice (?:dropped|lowered|softened|cracked|wavered|trembled|broke|hardened|sharpened|rasped|faltered)\\b"
+  - "\\bvoice,? (?:laced|tinged|dripping|heavy|thick) with\\b"

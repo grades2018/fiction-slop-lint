@@ -1,0 +1,8 @@
+extends: existence
+message: "A wave, rush or surge of emotion. Matched: %s. Show the reaction in the body or in a choice."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\ba (?:wave|rush|surge|pang|flood|jolt|flicker|twinge|stab|spike) of (?:relief|dread|calm|unease|peace|foreboding|nostalgia|panic|fear|guilt|sadness|anger|joy|longing|anxiety|despair|emotion|grief|warmth|pride)\\b"

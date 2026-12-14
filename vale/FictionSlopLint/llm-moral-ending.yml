@@ -1,0 +1,13 @@
+extends: existence
+message: "Tidy lesson or 'journey just begun' closing line. Matched: %s. End the scene on an image or an action, not a summary lesson."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:in the end|ultimately),? (?:it was|she realized|he realized|they realized|she knew|he knew)\\b"
+  - "\\bwould (?:never|ever) be the same\\b"
+  - "\\bthe journey (?:was|had) (?:only |just )?(?:begun|beginning)\\b"
+  - "\\bonly time would tell\\b"
+  - "\\bthis was (?:only|just) the beginning\\b"
+  - "\\bthe beginning of (?:something|a new chapter|a new era)\\b"

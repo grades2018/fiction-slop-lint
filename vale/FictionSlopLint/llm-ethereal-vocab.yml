@@ -1,0 +1,8 @@
+extends: existence
+message: "Vague elevated adjectives. Matched: %s. Describe the thing itself."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:ethereal|otherworldly|ineffable|indescribable|unfathomable|inexorable|visceral)\\b"

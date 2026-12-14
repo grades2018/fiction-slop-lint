@@ -1,0 +1,9 @@
+extends: existence
+message: "Sharp-as-a-razor style simile. Matched: %s. Replace with a specific detail."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:sharp|keen) as (?:a )?(?:razor|knife|glass|dagger|tack|blade)\\b"
+  - "\\b(?:hard|solid|cold|heavy|steady) as (?:a )?(?:rock|stone|steel|iron|nails|lead)\\b"

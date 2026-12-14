@@ -1,0 +1,8 @@
+extends: existence
+message: "'A mix of X and Y' emotion label. Matched: %s. Show one precise action instead of naming two feelings."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\ba (?:mix|mixture|blend|cocktail|swirl|storm|tangle|jumble) of (?:\\w+ ){0,2}(?:fear|excitement|anger|sadness|hope|relief|dread|curiosity|determination|joy|guilt|regret|anticipation|longing|worry|doubt|nerves|trepidation|sorrow|pride)\\b"

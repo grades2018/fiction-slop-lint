@@ -1,0 +1,12 @@
+extends: existence
+message: "Lips curving, smile tugging. Matched: %s. Prefer a specific, character-driven reaction."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\blips (?:curved|curled|twitched|quirked|parted|pressed|thinned|tugged|pulled|turned)\\b"
+  - "\\b(?:smile|grin|smirk) (?:tugged|played|ghosted|touched|tugging|crept|spread|flickered)\\b"
+  - "\\bwry (?:smile|grin|smirk)\\b"
+  - "\\bghost of a (?:smile|grin|smirk)\\b"
+  - "\\bcorners? of (?:his|her|their|my) (?:mouth|lips) (?:twitched|lifted|curved|quirked|turned|tugged|tilted|kicked|curled|crooked|pulled)\\b"

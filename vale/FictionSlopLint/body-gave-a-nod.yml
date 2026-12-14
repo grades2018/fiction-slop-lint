@@ -1,0 +1,8 @@
+extends: existence
+message: "'Gave a small nod/shrug/smile' light-verb beat. Matched: %s. Use the verb directly: she nodded."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:gave|offered|flashed|shot|cracked) (?:\\w+ )?(?:a |an )(?:small |slight |curt |short |brief |tight |sharp |quick |faint |soft |wry |tired |sad |crooked )?(?:nod|shrug|smile|grin|sigh|laugh|chuckle|smirk|wink)\\b"

@@ -1,0 +1,8 @@
+extends: existence
+message: "Names that language models reach for by default. Fine if intentional. Matched: %s. Check whether the name is a deliberate choice."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: false
+nonword: true
+tokens:
+  - "\\b(?:Elara|Kael|Lyra|Seraphina|Thorne|Zephyr|Lysander|Elowen|Aldric|Isolde|Kaelen|Aelara|Elias Thorne|Evelyn Hart)\\b"

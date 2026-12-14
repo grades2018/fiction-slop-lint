@@ -1,0 +1,12 @@
+extends: existence
+message: "Tears pricking, welling or spilling. Matched: %s. Let the reader get there from the situation."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\btears (?:pricked|welled|streamed|spilled|threatened|stung|brimmed|gathered|slipped|blurred)\\b"
+  - "\\bblinked back (?:the )?tears\\b"
+  - "\\bunshed tears\\b"
+  - "\\beyes (?:welled|brimmed|filled) with tears\\b"
+  - "\\bsalty tears\\b"

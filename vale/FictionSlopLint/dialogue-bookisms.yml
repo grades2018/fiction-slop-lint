@@ -1,0 +1,8 @@
+extends: existence
+message: "Showy speech verbs in place of 'said'. Matched: %s. 'Said' disappears, which is usually what you want."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:exclaimed|declared|proclaimed|opined|chortled|interjected|intoned|averred|queried|quipped|retorted|bellowed|simpered|cooed|crooned|ejaculated|expostulated)\\b"

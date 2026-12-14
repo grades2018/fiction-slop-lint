@@ -1,0 +1,10 @@
+extends: existence
+message: "Shoulders tensing, sagging or squaring. Matched: %s. Common default beat."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bshoulders (?:tensed|sagged|slumped|stiffened|squared|dropped|tightened|relaxed|shook|rose)\\b"
+  - "\\b(?:squared|straightened|hunched|shrugged) (?:his|her|their) shoulders\\b"
+  - "\\btension (?:left|drained from|melted from) (?:his|her) (?:shoulders|body)\\b"

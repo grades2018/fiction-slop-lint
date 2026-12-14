@@ -1,0 +1,10 @@
+extends: existence
+message: "Barely-above-a-whisper voice. Matched: %s. Use the line of dialogue itself to carry the quiet."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:barely|hardly|scarcely) (?:above|more than|louder than) a whisper\\b"
+  - "\\bin a (?:voice|tone) (?:barely|hardly) (?:above|louder)\\b"
+  - "\\bbarely audible\\b"

@@ -1,0 +1,8 @@
+extends: existence
+message: "Scene opening with a stock time or weather line. Matched: %s. Open on a character doing something."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "(?:^|\\n)\\s*It was (?:a |an )?(?:bright|cold|crisp|warm|gray|grey|quiet|rainy|sunny|dark|ordinary|typical|beautiful|chilly|perfect|dreary|bleak)[\\w ,]{0,25}(?:morning|evening|afternoon|night|day)\\b"

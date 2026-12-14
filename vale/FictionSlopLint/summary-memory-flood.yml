@@ -1,0 +1,10 @@
+extends: existence
+message: "Memories flooding back. Matched: %s. Give one concrete memory."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:all of it|everything|it all) (?:came|rushed|flooded|washed) (?:crashing |rushing )?back\\b"
+  - "\\bmemories (?:flooded|rushed|came flooding|washed|surged) (?:back|over|in)\\b"
+  - "\\bflooded (?:back )?with memories\\b"

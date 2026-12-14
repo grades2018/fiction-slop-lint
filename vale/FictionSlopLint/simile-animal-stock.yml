@@ -1,0 +1,13 @@
+extends: existence
+message: "Stock animal comparisons. Matched: %s. Use a comparison only your narrator would make."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\blike a (?:moth|moths) to (?:a )?flame\\b"
+  - "\\blike a deer (?:caught )?in (?:the )?headlights\\b"
+  - "\\blike a (?:bird|tiger|lion|animal) in a cage\\b"
+  - "\\blike a caged (?:animal|bird|tiger|lion|beast)\\b"
+  - "\\b(?:busy|brave|strong|stubborn|quiet|proud|free|wise|sly|blind) as (?:a |an )(?:bee|lion|ox|mule|mouse|peacock|bird|owl|fox|bat)\\b"
+  - "\\blike a (?:wounded|hunted|cornered) (?:animal|beast|deer)\\b"

@@ -1,0 +1,8 @@
+extends: existence
+message: "'Myriad' is a frequent filler. Matched: %s. Say how many, or name two."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bmyriad\\b"

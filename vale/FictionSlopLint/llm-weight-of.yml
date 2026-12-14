@@ -1,0 +1,8 @@
+extends: existence
+message: "The weight of something as a figurative load. Matched: %s. Use only if the weight is literal or earned."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bthe (?:full |crushing |sheer )?weight of (?:it all|it|everything|what (?:had|she|he|they|I|we) \\w+|(?:(?:the|his|her|their|my|your|our|its|this|that) )?(?:\\w+ )?(?:words?|world|silence|grief|guilt|loss|truth|history|responsibilit(?:y|ies)|expectations?|decisions?|choices?|years|memor(?:y|ies)|secrets?|past|future|lies|betrayal|regret|sorrow|shame|failure|duty|command|crown|stare|gaze|situation|moment|mistakes?|sins?))\\b"

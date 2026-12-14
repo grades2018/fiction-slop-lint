@@ -1,0 +1,11 @@
+extends: existence
+message: "Goosebumps, chills, raised neck hairs. Matched: %s. Cut or make it specific to the scene."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bgoose ?(?:bumps|flesh|pimples)\\b"
+  - "\\bchill (?:ran|crept|raced|snaked|slithered|crawled) (?:down|up|through)\\b"
+  - "\\bhairs? (?:on (?:the back of )?(?:his|her|my|their) (?:neck|arms?) )?(?:stood|rose|prickled)\\b"
+  - "\\bskin (?:crawled|prickled|tingled)\\b"

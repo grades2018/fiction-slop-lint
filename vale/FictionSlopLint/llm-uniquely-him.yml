@@ -1,0 +1,9 @@
+extends: existence
+message: "'Something uniquely him' or 'every fiber of her being' standing in for a real detail. Matched: %s. Name the actual smell, habit or urge."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:scent|smell|musk|taste) (?:that was )?(?:uniquely|distinctly|purely|entirely|unmistakably) (?:him|her|his|hers|his own|her own)\\b"
+  - "\\bevery (?:fib(?:er|re)|cell|nerve|ounce|inch) of (?:her|his|my|their|your|our) being\\b"

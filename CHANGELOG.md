@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.2 (2026-12-14)
+
+- New: a Vale style, `FictionSlopLint`, generated from the pattern rules by `tools/export_vale.py` (68 rules whole, 5 in part, 26 not exportable, listed in `vale/FictionSlopLint/manifest.json`). Each release attaches `FictionSlopLint.zip`. See `vale/README.md`.
 
 - `body-lips-smile` now also catches "the corners of her mouth tugged upward", "the corner of his mouth tilted up" and the kicked, curled and crooked forms. A tugged rug corner or a curled map corner stays clean. Rule count unchanged at 99.
 

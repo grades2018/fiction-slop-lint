@@ -1,0 +1,9 @@
+extends: existence
+message: "Quiet-as-the-grave style simile. Matched: %s. Describe the actual sounds."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:quiet|silent|still|dead) as (?:a mouse|the grave|death|a tomb|a stone|a statue)\\b"
+  - "\\bsilent as the grave\\b"

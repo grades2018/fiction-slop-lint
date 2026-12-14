@@ -1,0 +1,16 @@
+extends: existence
+message: "Chatbot or editing-prompt text left in the manuscript. Matched: %s. Delete leftover assistant text before sending the manuscript anywhere."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bas an ai(?: language model)?\\b"
+  - "\\bi hope this (?:helps|finds you)\\b"
+  - "\\bcertainly! here\\b"
+  - "\\bsure! here\\b"
+  - "\\bhere(?:'s| is) (?:the |a |your )(?:revised|rewritten|updated|expanded|continued?|next|polished) (?:version|chapter|draft|scene|passage|section)\\b"
+  - "\\bi(?:'m| am) sorry, but i (?:can(?:'t|not)|am unable)\\b"
+  - "\\bwould you like me to\\b"
+  - "\\blet me know if you(?:'d| would) like\\b"
+  - "\\bi cannot (?:continue|fulfill|assist|create|write)\\b"

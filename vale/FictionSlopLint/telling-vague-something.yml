@@ -1,0 +1,14 @@
+extends: existence
+message: "Vague 'something shifted/unreadable' phrasing. Matched: %s. Name the detail the viewpoint character actually notices."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bsomething (?:in|about) (?:his|her|their|the way)\\b"
+  - "\\bsomething (?:shifted|changed|stirred|flickered|passed between)\\b"
+  - "\\bsomething (?:unreadable|unspoken|unnamed|indefinable)\\b"
+  - "\\b(?:unreadable|unfathomable|inscrutable|indescribable) (?:expression|emotion|look|understanding)\\b"
+  - "\\ban emotion (?:she|he|they) (?:couldn't|could not) (?:name|place|read)\\b"
+  - "\\ba (?:flicker|flash|glimmer|shadow) of something\\b"
+  - "\\bunspoken (?:understanding|agreement|promise|question|words?) (?:passed|hung|lingered|stretched) between\\b"

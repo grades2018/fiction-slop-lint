@@ -1,0 +1,12 @@
+extends: existence
+message: "Narrator addressing the reader or announcing the theme. Matched: %s. Cut the throat-clearing and go straight to the point."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bit(?:'s| is) (?:worth|important) (?:noting|to note|remembering)\\b"
+  - "\\bit goes without saying\\b"
+  - "\\bneedless to say\\b"
+  - "\\bin (?:today's|this) (?:fast-paced|modern|ever-changing) world\\b"
+  - "\\bat the end of the day\\b"

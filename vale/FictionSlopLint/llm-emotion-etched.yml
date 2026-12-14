@@ -1,0 +1,10 @@
+extends: existence
+message: "Emotion etched, flickered or crossed a face. Matched: %s. Describe what the face actually does."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:determination|worry|fear|concern|resolve|exhaustion|pain|sorrow|surprise|anger|doubt|hurt|guilt|hope|relief) (?:etched|flickered|flashed|crossed|danced|clouded|played|shadowed) (?:across|on|in|over|through)\\b"
+  - "\\b(?:features|face|expression) (?:etched|twisted|contorted|hardened|softened) (?:with|in)\\b"
+  - "\\betched (?:with|in|across) \\w+"

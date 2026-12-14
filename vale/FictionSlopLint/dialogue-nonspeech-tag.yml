@@ -1,0 +1,8 @@
+extends: existence
+message: "Smile, nod or sigh used as a speech tag. Matched: %s. Split the action into its own sentence."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: false
+nonword: true
+tokens:
+  - "[,!?]\\\" (?:he|she|they) (?:smiled|grinned|laughed|sighed|nodded|shrugged|frowned|chuckled|smirked|winked|scowled|giggled|beamed|grimaced)\\b"

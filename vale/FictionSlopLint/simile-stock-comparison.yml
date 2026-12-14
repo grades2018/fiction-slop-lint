@@ -1,0 +1,13 @@
+extends: existence
+message: "Over-used time and speed comparisons. Matched: %s. Replace the proverb with a concrete image."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:fast|quick|swift|quickly|fast) as (?:lightning|the wind|a flash|a cat)\\b"
+  - "\\bspread like wildfire\\b"
+  - "\\blike (?:clockwork|a well-oiled machine)\\b"
+  - "\\bgood as gold\\b"
+  - "\\bin the blink of an eye\\b"
+  - "\\bstuck out like a sore thumb\\b"

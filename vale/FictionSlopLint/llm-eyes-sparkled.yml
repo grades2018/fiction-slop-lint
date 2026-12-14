@@ -1,0 +1,9 @@
+extends: existence
+message: "Sparkling, twinkling or dancing eyes. Matched: %s. Pick a behaviour that shows the mood."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\beyes (?:sparkled|twinkled|glittered|danced|gleamed|shone|glinted|lit up|shimmered)\\b"
+  - "\\b(?:sparkle|twinkle|glint|gleam|mischief) in (?:his|her|their|my) eyes\\b"

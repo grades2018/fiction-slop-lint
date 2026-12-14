@@ -1,0 +1,10 @@
+extends: existence
+message: "Habitual routine summary. Matched: %s. Pick one specific morning and play it."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:fell|settled|slipped|fall|settle) into (?:a|an|their|her|his) (?:routine|rhythm|pattern|comfortable)\\b"
+  - "\\bbecame (?:a|their|her|his) (?:routine|ritual|habit)\\b"
+  - "\\b(?:every|each) (?:morning|evening|day|night|afternoon|weekend)(?:,)? (?:she|he|they|i|we)\\b"

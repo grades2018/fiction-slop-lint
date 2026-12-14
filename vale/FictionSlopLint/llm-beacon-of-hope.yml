@@ -1,0 +1,9 @@
+extends: existence
+message: "Beacon of hope, ray of light. Matched: %s. Be specific about what she hopes for."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bbeacon of (?:hope|light|strength)\\b"
+  - "\\ba (?:glimmer|ray|flicker|spark) of hope\\b"

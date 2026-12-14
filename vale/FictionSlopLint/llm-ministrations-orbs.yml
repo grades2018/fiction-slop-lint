@@ -1,0 +1,13 @@
+extends: existence
+message: "Over-poetic words for ordinary things. Matched: %s. Use the plain word."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bministrations\\b"
+  - "\\b(?:blue|green|grey|gray|brown|hazel|amber|emerald|sapphire|azure|cerulean|violet|chocolate|obsidian|onyx|jade|cobalt|ebony)\\s+orbs\\b"
+  - "\\borbs\\s+(?:met|found|locked|narrowed|widened|flashed|glistened|sparkled|bored|searched|darkened|softened)\\b"
+  - "\\bmolten (?:gold|silver|eyes|gaze)\\b"
+  - "\\bsmoldering gaze\\b"
+  - "\\bcrystalline\\b"

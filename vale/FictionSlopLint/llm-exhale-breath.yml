@@ -1,0 +1,10 @@
+extends: existence
+message: "Let out a slow breath, a shaky exhale. Matched: %s. Characters breathe constantly. Keep it for moments where it changes something."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:let|lets|letting|released|releasing|exhaled|blew|blowing) (?:out )?(?:a|an) (?:slow |shaky |long |deep |ragged |shuddering |steadying |quiet |heavy )?(?:breath|sigh|exhale)\\b"
+  - "\\bexhaled (?:slowly|shakily|sharply)\\b"
+  - "\\btook a (?:deep|steadying|shaky|slow|long) breath\\b"

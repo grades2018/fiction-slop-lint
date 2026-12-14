@@ -1,0 +1,9 @@
+extends: existence
+message: "Stock praise phrase. A plain verb usually says it better. Matched: %s. Say what the thing shows, with a concrete detail."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:a|the) testament to\\b"
+  - "\\b(?:stands?|stood|served|serves) as a testament\\b"

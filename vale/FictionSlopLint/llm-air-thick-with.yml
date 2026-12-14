@@ -1,0 +1,8 @@
+extends: existence
+message: "Air thick with tension, heavy with something. Matched: %s. Show what people do when tension is in the room."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:thick|heavy|charged) with (?:tension|anticipation|unspoken|dread|emotion|promise)\\b"

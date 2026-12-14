@@ -1,0 +1,9 @@
+extends: existence
+message: "Dialogue that announces its own emotion. Matched: %s. If the line needs a label, rewrite the line."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:he|she|they|i) (?:said|asked|replied) (?:with|in) (?:a|an) (?:sigh|smile|laugh|frown|tone|voice) (?:of|that was|full of|filled with)\\b"
+  - "\\bwith (?:a|an) (?:edge|hint|note|touch|trace) of (?:sarcasm|bitterness|irony|amusement|steel|anger|sadness)\\b"

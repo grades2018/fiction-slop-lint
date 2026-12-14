@@ -1,0 +1,9 @@
+extends: existence
+message: "'Couldn't help but' is a weak filler construction. Matched: %s. Use the direct verb."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bcould(?:n't| not) help but\\b"
+  - "\\bcan(?:'t|not) help but\\b"

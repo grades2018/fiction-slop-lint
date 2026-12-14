@@ -1,0 +1,11 @@
+extends: existence
+message: "Announced realization. Matched: %s. Let readers make the connection from the evidence."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:realized|realised|understood|knew|saw) (?:then |now |suddenly |in that moment )?that (?:nothing|everything|this) (?:would|was|had)\\b"
+  - "\\bin that moment,? (?:she|he|they|i) (?:realized|realised|knew|understood)\\b"
+  - "\\bit (?:hit|struck|dawned on) (?:her|him|them|me)\\b"
+  - "\\bthe realization (?:hit|washed|dawned|struck|settled)\\b"

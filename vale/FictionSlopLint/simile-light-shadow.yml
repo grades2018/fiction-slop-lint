@@ -1,0 +1,10 @@
+extends: existence
+message: "Dancing light, creeping shadow. Matched: %s. Be specific about the source and the room."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:light|shadows?|flames?|sunlight|moonlight|firelight|lamplight|candlelight) (?:danced|flickered|played|pooled|spilled|painted|bathed|kissed|stretched|crept|loomed|clung|licked)\\b"
+  - "\\bbathed in (?:golden|silver|soft|warm|pale|amber)\\b"
+  - "\\b(?:darkness|dark|night) (?:swallowed|consumed|enveloped|engulfed|wrapped|pressed|closed in)\\b"

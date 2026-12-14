@@ -1,0 +1,12 @@
+extends: existence
+message: "Stomach dropping, churning or knotting. Matched: %s. Replace with a particular sensation."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bstomach (?:dropped|churned|twisted|knotted|flipped|clenched|lurched|tightened|fluttered|sank|turned)\\b"
+  - "\\bpit of (?:his|her|my|their) stomach\\b"
+  - "\\b(?:stomach|belly|gut|tummy) (?:was |felt |were )?(?:full of|filled with|alive with|aflutter with) butterflies\\b"
+  - "\\b(?:had|has|have|got|gets|get|getting|having|felt|feel|feels|feeling|gave (?:me|him|her|them|us|you)) (?:the |a few |some )?butterflies\\b"
+  - "\\b(?:gut|stomach) (?:in|into) knots\\b"

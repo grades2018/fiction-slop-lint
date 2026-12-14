@@ -1,0 +1,9 @@
+extends: existence
+message: "Emotion stated directly as a label. Matched: %s. Show it with a choice or an action."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:felt|was|were) (?:filled|flooded|consumed|overcome|overwhelmed|gripped|seized) (?:with|by)\\b"
+  - "\\b(?:he|she|they|i) (?:felt|was feeling) (?:so |very |extremely |incredibly |a little |utterly )?(?:sad|angry|happy|afraid|scared|nervous|anxious|excited|lonely|guilty|hopeful|relieved|ashamed|jealous|exhausted|overwhelmed)\\b"

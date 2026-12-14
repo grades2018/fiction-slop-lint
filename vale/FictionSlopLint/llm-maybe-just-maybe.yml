@@ -1,0 +1,9 @@
+extends: existence
+message: "'Maybe, just maybe' hope beat, or 'for the first time in a long time'. Matched: %s. Let the hope show in a choice or an action, and cut the hedge."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:maybe,? just maybe|perhaps,? just perhaps)\\b"
+  - "\\bfor the first time in (?:a long time|a long while|years|months|forever|what felt like (?:years|forever|an eternity|a lifetime))\\b"

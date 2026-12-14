@@ -1,0 +1,10 @@
+extends: existence
+message: "Character introduced by a type label. Matched: %s. Show the trait in an action."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bthe kind of (?:person|man|woman|girl|boy|guy|people) (?:who|that)\\b"
+  - "\\bwas a (?:woman|man|girl|boy) (?:of few words|of\\b)"
+  - "\\bwas not (?:a|the) (?:woman|man|person|girl|boy) (?:who|to)\\b"

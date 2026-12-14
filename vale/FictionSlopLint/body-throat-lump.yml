@@ -1,0 +1,11 @@
+extends: existence
+message: "Swallowing hard, lump in the throat. Matched: %s. Vary the nervous tell."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bswallowed (?:hard|thickly|the lump|nervously|audibly)\\b"
+  - "\\blump (?:(?:rose|formed|caught|lodged|grew|sat|stuck|rising|forming) )?(?:up )?in (?:his|her|their|my|the) throat\\b"
+  - "\\bthroat (?:tightened|constricted|went dry|closed|bobbed)\\b"
+  - "\\bmouth (?:went|was|felt|turned) dry\\b"

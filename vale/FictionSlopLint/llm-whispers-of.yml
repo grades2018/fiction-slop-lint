@@ -1,0 +1,9 @@
+extends: existence
+message: "Whispers of the past or ancient things. Matched: %s. Name the memory or object."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bwhispers? of (?:the |an |a )?(?:past|forgotten|ancient|long[- ]lost|old|distant|bygone)\\b"
+  - "\\becho(?:es)? of (?:the |a |an )?(?:past|forgotten|ancient|long[- ]lost|bygone)\\b"

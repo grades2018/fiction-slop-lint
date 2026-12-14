@@ -1,0 +1,14 @@
+extends: existence
+message: "Stock ominous foreshadowing. Matched: %s. Trust the plot to carry the stakes."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bthe calm before the storm\\b"
+  - "\\ba storm (?:was|is) (?:brewing|coming|approaching)\\b"
+  - "\\bwould change everything\\b"
+  - "\\bchanged everything\\b"
+  - "\\bset (?:the )?(?:events|things) in motion\\b"
+  - "\\bbut (?:she|he|they) (?:didn't|did not) know\\b"
+  - "\\bsomething (?:was|felt) (?:off|wrong)\\b"

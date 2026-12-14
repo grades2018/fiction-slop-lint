@@ -1,0 +1,7 @@
+{
+  "feed": "https://github.com/grades2018/fiction-slop-lint/releases.atom",
+  "vale_version": ">=3.0.0",
+  "license_files": [
+    "LICENSE"
+  ]
+}

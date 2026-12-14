@@ -1,0 +1,8 @@
+extends: existence
+message: "Tag followed by a voice description clause. Matched: %s. One voice note per scene is plenty."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:said|asked|replied|whispered|murmured|muttered|answered),? (?:his|her|their) voice (?:\\w+ )?(?:thick|low|soft|rough|hoarse|steady|tight|laced|tinged|dripping|barely|flat|cold|calm|heavy)\\b"

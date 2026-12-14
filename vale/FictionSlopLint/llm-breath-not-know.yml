@@ -1,0 +1,11 @@
+extends: existence
+message: "The breath-you-did-not-know-you-were-holding line. Matched: %s. Cut it. If the character is tense, show the tension another way."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bbreath (?:he|she|they|i|we|you)(?: had|'d)? ?(?:hadn't|had not|didn't|did not|never)? ?(?:been )?(?:known|realized|realised|know|realize|realise)\\b"
+  - "\\bhadn't (?:realized|realised|known) (?:he|she|they|i|we) (?:was|were|had been) holding (?:a |their |his |her )?breath\\b"
+  - "\\bbreath (?:he|she|they|i) (?:hadn't|had not|didn't|did not) (?:realize|realise|know)\\b"
+  - "\\bhadn't (?:even )?(?:realized|realised|known) (?:he|she|they|i)(?:'d| had) been holding\\b"

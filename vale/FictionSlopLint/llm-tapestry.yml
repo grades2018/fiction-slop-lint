@@ -1,0 +1,10 @@
+extends: existence
+message: "Figurative 'tapestry' (a tapestry of, a rich tapestry) is a frequent filler. Matched: %s. Name the actual voices or details."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\btapestr(?:y|ies) of\\b"
+  - "\\b(?:rich|vibrant|intricate|colou?rful|complex|vast|living|delicate|grand|beautiful|shimmering|tangled|ever-changing) tapestr(?:y|ies)\\b"
+  - "\\b(?:woven|weaves?|weaving|wove) (?:into |together )?(?:a |the |an? \\w+ )?tapestr(?:y|ies)\\b"

@@ -1,0 +1,10 @@
+extends: existence
+message: "White knuckles. Matched: %s. Try what the hand does with the object."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bknuckles (?:turned|went|were|whitened|white|paled)\\b"
+  - "\\bwhite[- ]knuckled\\b"
+  - "\\buntil (?:his|her|their) knuckles\\b"

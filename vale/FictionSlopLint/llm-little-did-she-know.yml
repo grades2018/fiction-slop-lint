@@ -1,0 +1,9 @@
+extends: existence
+message: "Narrator-wink foreshadowing. Matched: %s. Let the later scene prove it instead of announcing it."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\blittle did (?:he|she|they|i|we|you|[A-Z][a-z]+) (?:know|realize|realise|suspect|guess|imagine)\\b"
+  - "\\bunbeknownst to\\b"

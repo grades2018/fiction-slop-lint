@@ -1,0 +1,9 @@
+extends: existence
+message: "Like a punch or knife to the gut. Matched: %s. Use a literal reaction."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\blike a (?:punch|kick|knife|dagger|blow|slap|fist) (?:to|in) the (?:gut|heart|stomach|chest|face|ribs)\\b"
+  - "\\bfelt like a (?:punch|kick|blow|slap)\\b"

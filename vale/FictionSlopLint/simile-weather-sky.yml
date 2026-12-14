@@ -1,0 +1,13 @@
+extends: existence
+message: "Stock sky and weather lines. Matched: %s. Name something only this place has."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bdark and stormy night\\b"
+  - "\\brain (?:hammered|lashed|pattered|drummed) (?:against|on|at)\\b"
+  - "\\bsun (?:dipped|sank|slipped|set) (?:below|beneath) the horizon\\b"
+  - "\\b(?:painting|painted|painting the) the sky\\b"
+  - "\\bgolden hour\\b"
+  - "\\bcrisp (?:autumn|morning) air\\b"

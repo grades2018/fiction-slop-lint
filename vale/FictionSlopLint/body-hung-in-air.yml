@@ -1,0 +1,9 @@
+extends: existence
+message: "Words or tension hanging in the air. Matched: %s. Show the reaction instead."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:words|things|questions|tension|promise|unspoken\\w*|accusation|question) (?:hung|lingered|hovered) (?:heavy |heavily )?(?:in the air|between them)\\b"
+  - "\\bhung (?:heavy )?in the air\\b"

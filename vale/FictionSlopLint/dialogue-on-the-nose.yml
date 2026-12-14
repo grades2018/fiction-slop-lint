@@ -1,0 +1,14 @@
+extends: existence
+message: "Stock on-the-nose dialogue lines. Matched: %s. Let characters talk around the issue."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bwe need to talk\\b"
+  - "\\bi need you to (?:listen|understand|trust me)\\b"
+  - "\\bthere(?:'s| is) something (?:you|i) (?:need|have) to (?:tell|know|show)\\b"
+  - "\\bthis changes everything\\b"
+  - "\\bit(?:'s| is) not what it looks like\\b"
+  - "\\byou don't understand\\b"
+  - "\\bas you (?:already )?know\\b"

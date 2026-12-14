@@ -1,0 +1,9 @@
+extends: existence
+message: "Rhetorical question aimed at the reader. Matched: %s. Rhetorical question chains are a common AI tell. Use sparingly."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bwhat (?:if|was|could)[^.?!\\n]{0,60}\\?\\s"
+  - "\\bhow (?:could|had) (?:she|he|they|it) (?:have |possibly )?(?:missed|known|forgotten)\\b[^.?!\\n]{0,40}\\?"

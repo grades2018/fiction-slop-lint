@@ -1,0 +1,10 @@
+extends: existence
+message: "Symphony, kaleidoscope or dance of abstractions. Matched: %s. List one or two concrete things instead."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\ba (?:symphony|kaleidoscope|cacophony|mosaic|tapestry|crescendo) of\\b"
+  - "\\bthe (?:symphony|kaleidoscope|cacophony) of\\b"
+  - "\\bdance of (?:light|shadows?|colou?rs?|emotions?|flames?)\\b"

@@ -1,0 +1,8 @@
+extends: existence
+message: "Place names that language models reach for by default. Matched: %s. Check whether the name is a deliberate choice."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: false
+nonword: true
+tokens:
+  - "\\b(?:Eldoria|Willowbrook|Oakhaven|Ravenswood|Silverwood|Everwood|Millbrook|Whisperwood|Misty Hollow|Stormhaven|Eldermere|Havenbrook|Thornfield Vale)\\b"

@@ -1,0 +1,9 @@
+extends: existence
+message: "Stock temperature or colour simile. Matched: %s. Invent something that belongs to your setting."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:as )?(?:cold|pale|white|black|green|red) as (?:ice|death|a ghost|snow|a sheet|night|coal|pitch|envy|a beet)\\b"
+  - "\\bgreen with envy\\b"

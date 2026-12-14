@@ -1,0 +1,11 @@
+extends: existence
+message: "Wake-up, alarm or mirror scene opening. Matched: %s. Start the scene later, in motion."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:woke (?:up )?to the (?:sound|sight|smell)|jolted awake|startled awake|shot up in bed|bolted upright|snapped awake)\\b"
+  - "\\b(?:studied|examined|stared at) (?:his|her) (?:own )?reflection\\b"
+  - "\\bstared (?:back )?at (?:him|her)self in the mirror\\b"
+  - "\\blooked (?:at|into) (?:the|a) mirror\\b"

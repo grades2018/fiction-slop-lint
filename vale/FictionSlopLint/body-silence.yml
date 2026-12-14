@@ -1,0 +1,12 @@
+extends: existence
+message: "Silence stretching, hanging or settling. Matched: %s. Describe what is audible in the quiet."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\bsilence (?:stretched|hung|settled|fell|descended|lingered|thickened|pressed|reigned|stretched between)\\b"
+  - "\\ba beat of silence\\b"
+  - "\\bthe silence between them\\b"
+  - "\\bpregnant (?:pause|silence)\\b"
+  - "\\bdeafening silence\\b"

@@ -1,0 +1,10 @@
+extends: existence
+message: "Touch that sends electricity, sparks or a jolt through a character. Matched: %s. Name the specific, physical thing the touch changes, or let the character react in a choice instead of a current."
+link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - "\\b(?:jolts?|surges?|sparks?|currents?|bolts?|zings?) of (?:electricity|heat|awareness) (?:shot|ran|raced|surged|coursed|went|spread|crackled|zipped|zinged|skittered|sizzled) (?:up|down|through|across|along) (?:her|his|my|their|your) (?:arm|arms|spine|body|veins|skin|fingers|hand|hands|chest|back|wrist|neck|core)\\b"
+  - "\\bsent (?:a )?(?:jolts?|sparks?|shocks?|a current|electricity|zings?) (?:of (?:electricity|heat|awareness) )?(?:up|down|through|across|along) (?:her|his|my|their|your) (?:arm|arms|spine|body|veins|skin|fingers|hand|hands|chest|back|wrist|neck|core)\\b"
+  - "\\b(?:arm|hand|wrist|fingers|palm|cheek|lips|mouth) (?:tingled|burned|sizzled|buzzed|hummed) where (?:his|her|their|my|your) (?:fingers|hand|hands|lips|skin|mouth|thumb) (?:had )?(?:touched|brushed|grazed|been)\\b"
