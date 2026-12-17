@@ -244,8 +244,8 @@
     {
       "id": "body-voice-quality",
       "category": "body-cliche",
-      "patterns": 2,
-      "of": 2
+      "patterns": 4,
+      "of": 4
     },
     {
       "id": "body-silence",
@@ -432,8 +432,8 @@
     {
       "id": "body-stomach",
       "category": "body-cliche",
-      "patterns": 5,
-      "of": 6
+      "patterns": 7,
+      "of": 8
     },
     {
       "id": "body-electric-touch",

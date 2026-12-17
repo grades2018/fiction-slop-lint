@@ -1,5 +1,5 @@
 extends: existence
-message: "Stomach dropping, churning or knotting. Matched: %s. Replace with a particular sensation."
+message: "Stomach dropping, churning or knotting, or a chest that tightens. Matched: %s. Replace with a particular sensation."
 link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
 level: warning
 ignorecase: true
@@ -10,3 +10,5 @@ tokens:
   - "\\b(?:stomach|belly|gut|tummy) (?:was |felt |were )?(?:full of|filled with|alive with|aflutter with) butterflies\\b"
   - "\\b(?:had|has|have|got|gets|get|getting|having|felt|feel|feels|feeling|gave (?:me|him|her|them|us|you)) (?:the |a few |some )?butterflies\\b"
   - "\\b(?:gut|stomach) (?:in|into) knots\\b"
+  - "\\b(?:her|his|their|my) chests? (?:tightened|constricted|squeezed|seized|ached)\\b"
+  - "\\b(?:a |the )?(?:tightness|tight band|band) (?:in|around|across) (?:her|his|their|my) chest\\b"

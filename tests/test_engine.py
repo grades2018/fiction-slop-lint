@@ -529,3 +529,45 @@ class MouthCornerSearchingEyesVagueFlickerTests(unittest.TestCase):
             "A flash of lightning lit the barn.",
         ]:
             self.assertNotIn("telling-vague-something", ids(analyze(text)), text)
+
+
+class HeartSqueezeChestTrustVoiceTests(unittest.TestCase):
+    def test_heart_squeezed_or_twisted(self):
+        for text in ["His heart squeezed.", "Her heart twisted at the sight of him."]:
+            self.assertIn("body-heartbeat", ids(analyze(text)), text)
+        for text in [
+            "She squeezed the heart-shaped stress ball.",
+            "The road twisted through the heart of the city.",
+        ]:
+            self.assertNotIn("body-heartbeat", ids(analyze(text)), text)
+
+    def test_chest_tightened(self):
+        for text in [
+            "Her chest tightened.",
+            "My chest constricted when the phone rang.",
+            "A tightness in his chest made him stop.",
+            "A tight band around her chest refused to loosen.",
+        ]:
+            self.assertIn("body-stomach", ids(analyze(text)), text)
+        for text in [
+            "He tightened the chest strap on his pack.",
+            "The doctor listened to his chest.",
+            "She felt a tightness in her hamstrings.",
+            "The treasure chest squeezed into the hold.",
+        ]:
+            self.assertNotIn("body-stomach", ids(analyze(text)), text)
+
+    def test_not_trusting_voice(self):
+        for text in [
+            "She nodded, not trusting her voice.",
+            "He swallowed, not trusting his own voice to stay steady.",
+            "He didn't trust himself to speak.",
+            "I did not trust myself to answer.",
+        ]:
+            self.assertIn("body-voice-quality", ids(analyze(text)), text)
+        for text in [
+            "She kept talking, not trusting her voice assistant with the shopping list.",
+            "He didn't trust himself around the dog.",
+            "They did not trust the voice on the radio.",
+        ]:
+            self.assertNotIn("body-voice-quality", ids(analyze(text)), text)

@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- `body-heartbeat` now also catches "his heart squeezed" and "her heart twisted". A squeezed heart-shaped stress ball and a road that twisted through the heart of the city stay clean. Rule count unchanged at 99.
+
+- `body-stomach` now also catches a tightening chest: "her chest tightened", "my chest constricted", "a tightness in his chest" and "a tight band around her chest". Chest straps, a doctor listening to a chest, tight hamstrings and a treasure chest stay clean. Rule count unchanged at 99.
+
+- `body-voice-quality` now also catches "she nodded, not trusting her voice" and "he didn't trust himself to speak". A voice assistant, not trusting himself around the dog and a voice on the radio stay clean. Rule count unchanged at 99.
+
+- The Vale style is regenerated for these rules (still 68 whole, 5 partial, 26 not exported).
+
 ## 0.2.2 (2026-12-14)
 
 - New: a Vale style, `FictionSlopLint`, generated from the pattern rules by `tools/export_vale.py` (68 rules whole, 5 in part, 26 not exportable, listed in `vale/FictionSlopLint/manifest.json`). Each release attaches `FictionSlopLint.zip`. See `vale/README.md`.

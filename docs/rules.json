@@ -709,7 +709,7 @@
    "type": "pattern",
    "message": "Heart pounding, racing or skipping.",
    "patterns": [
-    "\\b(?:her|his|their|my|the) hearts? (?:pounded|hammered|thundered|raced|skipped a beat|leapt|leaped|stuttered|fluttered|clenched|sank|dropped|lurched|thudded|drummed|pounding|racing)\\b",
+    "\\b(?:her|his|their|my|the) hearts? (?:pounded|hammered|thundered|raced|skipped a beat|leapt|leaped|stuttered|fluttered|clenched|squeezed|twisted|sank|dropped|lurched|thudded|drummed|pounding|racing)\\b",
     "\\b(?:her|his|their|my|the) hearts? (?:did|gave|made) (?:a|an) (?:little |small |funny |sudden |sharp )?(?:flip|flip-flop|somersault|lurch|leap|skip|stutter|jolt|hiccup)\\b",
     "\\bheart in (?:her|his|their|my) (?:throat|chest|mouth)\\b",
     "\\bpulse (?:pounded|raced|quickened|roared|thrummed|jumped)\\b",
@@ -784,14 +784,16 @@
    "category": "body-cliche",
    "severity": "warn",
    "type": "pattern",
-   "message": "Stomach dropping, churning or knotting.",
+   "message": "Stomach dropping, churning or knotting, or a chest that tightens.",
    "patterns": [
     "\\bstomach (?:dropped|churned|twisted|knotted|flipped|clenched|lurched|tightened|fluttered|sank|turned)\\b",
     "\\bpit of (?:his|her|my|their) stomach\\b",
     "\\bbutterflies\\b(?=[^.!?\\n]{0,30}\\b(?:stomach|belly|gut|tummy)\\b)",
     "\\b(?:stomach|belly|gut|tummy) (?:was |felt |were )?(?:full of|filled with|alive with|aflutter with) butterflies\\b",
     "\\b(?:had|has|have|got|gets|get|getting|having|felt|feel|feels|feeling|gave (?:me|him|her|them|us|you)) (?:the |a few |some )?butterflies\\b",
-    "\\b(?:gut|stomach) (?:in|into) knots\\b"
+    "\\b(?:gut|stomach) (?:in|into) knots\\b",
+    "\\b(?:her|his|their|my) chests? (?:tightened|constricted|squeezed|seized|ached)\\b",
+    "\\b(?:a |the )?(?:tightness|tight band|band) (?:in|around|across) (?:her|his|their|my) chest\\b"
    ],
    "examples": [
     "Her stomach dropped.",
@@ -988,14 +990,17 @@
    "category": "body-cliche",
    "severity": "info",
    "type": "pattern",
-   "message": "Voice cracking, wavering, dropping.",
+   "message": "Voice cracking, wavering, dropping, or a character who does not trust their voice.",
    "patterns": [
     "\\b(?:his|her|their|my) voice (?:dropped|lowered|softened|cracked|wavered|trembled|broke|hardened|sharpened|rasped|faltered)\\b",
-    "\\bvoice,? (?:laced|tinged|dripping|heavy|thick) with\\b"
+    "\\bvoice,? (?:laced|tinged|dripping|heavy|thick) with\\b",
+    "\\b(?:not|without|never) trusting (?:her|his|their|my) (?:own )?voice(?: to\\b|[,.;:!?]|$)",
+    "\\b(?:didn't|did not|couldn't|could not|don't|do not|doesn't|does not|not|never) trust(?:ing)? (?:herself|himself|themselves|myself|yourself) to (?:speak|answer|reply|respond|say anything|say a word)\\b"
    ],
    "examples": [
     "Her voice cracked.",
-    "His voice, laced with sarcasm, filled the room."
+    "His voice, laced with sarcasm, filled the room.",
+    "She nodded, not trusting her voice."
    ],
    "suggestion": "Let the words carry the tone."
   },
