@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- `body-knuckles-white` now also catches nails digging/biting into palms ("her nails dug into her palms", "digging her nails into her palms") and hands balling/clenching into fists ("his hands balled into tight fists", "her fists clenched at her sides"). Driving nails into wood, palm trees, and gripping a rope stay clean. Rule count unchanged at 99.
+
+- `body-hand-hair` now also catches "tucked/tucking a stray lock/strand/curl of hair" variants. Tucking a blanket and a stray dog stay clean. Rule count unchanged at 99.
+
+- `body-tears` now also catches "fought/held/choked/swallowed back tears" and "a single tear rolled/slipped/trickled". Fighting back at a bridge, holding back a curtain, and a tear in a jacket sleeve stay clean. Rule count unchanged at 99.
+
 - `body-heartbeat` now also catches "his heart squeezed" and "her heart twisted". A squeezed heart-shaped stress ball and a road that twisted through the heart of the city stay clean. Rule count unchanged at 99.
 
 - `body-stomach` now also catches a tightening chest: "her chest tightened", "my chest constricted", "a tightness in his chest" and "a tight band around her chest". Chest straps, a doctor listening to a chest, tight hamstrings and a treasure chest stay clean. Rule count unchanged at 99.

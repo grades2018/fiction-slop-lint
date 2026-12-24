@@ -39,7 +39,7 @@ Generated with `fiction-slop-lint --list-rules --markdown`. Severity: `error` fo
 | `body-heartbeat` | body-cliche | warn | pattern | Heart pounding, racing or skipping. |
 | `body-breath-caught` | body-cliche | warn | pattern | Breath catching or hitching. |
 | `body-jaw` | body-cliche | warn | pattern | Clenched, tightened or ticking jaw. |
-| `body-knuckles-white` | body-cliche | warn | pattern | White knuckles. |
+| `body-knuckles-white` | body-cliche | warn | pattern | White knuckles, nails digging into palms, or hands balling into fists. |
 | `body-stomach` | body-cliche | warn | pattern | Stomach dropping, churning or knotting, or a chest that tightens. |
 | `body-eyes-gesture` | body-cliche | warn | pattern | Narrowing, widening, flashing or rolling eyes. |
 | `body-gave-a-nod` | body-cliche | info | pattern | 'Gave a small nod/shrug/smile' light-verb beat. |

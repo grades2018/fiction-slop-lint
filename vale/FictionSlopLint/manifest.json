@@ -184,8 +184,8 @@
     {
       "id": "body-knuckles-white",
       "category": "body-cliche",
-      "patterns": 3,
-      "of": 3
+      "patterns": 7,
+      "of": 7
     },
     {
       "id": "body-eyes-gesture",
@@ -226,8 +226,8 @@
     {
       "id": "body-tears",
       "category": "body-cliche",
-      "patterns": 5,
-      "of": 5
+      "patterns": 7,
+      "of": 7
     },
     {
       "id": "body-tired-gestures",

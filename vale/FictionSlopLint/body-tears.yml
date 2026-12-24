@@ -10,3 +10,5 @@ tokens:
   - "\\bunshed tears\\b"
   - "\\beyes (?:welled|brimmed|filled) with tears\\b"
   - "\\bsalty tears\\b"
+  - "\\b(?:fought|fighting|held|holding|choked|choking|swallowed) back (?:the |her |his |their |my )?tears\\b"
+  - "\\ba single tear (?:rolled|slipped|traced|trickled|fell|escaped)\\b"

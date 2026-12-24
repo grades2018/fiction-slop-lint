@@ -768,14 +768,19 @@
    "category": "body-cliche",
    "severity": "warn",
    "type": "pattern",
-   "message": "White knuckles.",
+   "message": "White knuckles, nails digging into palms, or hands balling into fists.",
    "patterns": [
     "\\bknuckles (?:turned|went|were|whitened|white|paled)\\b",
     "\\bwhite[- ]knuckled\\b",
-    "\\buntil (?:his|her|their) knuckles\\b"
+    "\\buntil (?:his|her|their) knuckles\\b",
+    "\\b(?:her|his|their|my) (?:finger)?nails (?:dug|bit|pressed|cut) into (?:her|his|their|my) palms?\\b",
+    "\\b(?:digging|biting|pressing) (?:her|his|their|my) (?:finger)?nails into (?:her|his|their|my) palms?\\b",
+    "\\b(?:her|his|their|my) hands (?:clenched|balled|curled) into (?:tight )?fists\\b",
+    "\\b(?:her|his|their|my) fists clenched at (?:her|his|their|my) sides\\b"
    ],
    "examples": [
-    "She gripped the rail until her knuckles turned white."
+    "She gripped the rail until her knuckles turned white.",
+    "Her nails dug into her palms."
    ],
    "suggestion": "Try what the hand does with the object."
   },
@@ -865,7 +870,7 @@
    "patterns": [
     "\\b(?:ran|runs|running|raked|rakes|raking|dragged|drags|dragging|shoved|scrubbed) (?:a |his |her |their |my |both )?(?:hand|hands|fingers) (?:through|over|across|along) (?:his|her|their|my) (?:hair|face|scalp|jaw|neck)\\b",
     "\\bran a (?:hand|palm) down (?:his|her|their) face\\b",
-    "\\btucked (?:a |the )?(?:strand|lock|loose strand|wisp) of hair\\b",
+    "\\b(?:tucked|tucking) (?:a |the )?(?:stray |loose )?(?:strand|lock|curl|wisp) of hair\\b",
     "\\bpush(?:ed)? (?:a )?(?:strand|lock) of hair\\b"
    ],
    "examples": [
@@ -941,11 +946,14 @@
     "\\bblinked back (?:the )?tears\\b",
     "\\bunshed tears\\b",
     "\\beyes (?:welled|brimmed|filled) with tears\\b",
-    "\\bsalty tears\\b"
+    "\\bsalty tears\\b",
+    "\\b(?:fought|fighting|held|holding|choked|choking|swallowed) back (?:the |her |his |their |my )?tears\\b",
+    "\\ba single tear (?:rolled|slipped|traced|trickled|fell|escaped)\\b"
    ],
    "examples": [
     "Tears welled in her eyes.",
-    "He blinked back tears."
+    "He blinked back tears.",
+    "A single tear rolled down her cheek."
    ],
    "suggestion": "Let the reader get there from the situation."
   },

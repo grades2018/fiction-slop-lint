@@ -571,3 +571,49 @@ class HeartSqueezeChestTrustVoiceTests(unittest.TestCase):
             "They did not trust the voice on the radio.",
         ]:
             self.assertNotIn("body-voice-quality", ids(analyze(text)), text)
+
+class NailsPalmsStrayHairSingleTearTests(unittest.TestCase):
+    def test_nails_palms_and_balled_fists(self):
+        for text in [
+            "Her nails dug into her palms.",
+            "His fingernails bit into his palm.",
+            "She stood still, digging her nails into her palms.",
+            "His hands balled into tight fists.",
+            "Her fists clenched at her sides.",
+        ]:
+            self.assertIn("body-knuckles-white", ids(analyze(text)), text)
+        for text in [
+            "He drove rusty nails into the fence post.",
+            "The palm trees swayed beside the harbor.",
+            "She clenched the rope with both hands.",
+        ]:
+            self.assertNotIn("body-knuckles-white", ids(analyze(text)), text)
+
+    def test_tucking_stray_hair(self):
+        for text in [
+            "She tucked a stray lock of hair behind her ear.",
+            "Tucking a stray strand of hair behind her ear, she looked away.",
+            "He tucked a loose curl of hair behind her ear.",
+        ]:
+            self.assertIn("body-hand-hair", ids(analyze(text)), text)
+        for text in [
+            "He tucked the wool blanket under her chin.",
+            "A stray dog trotted past the barber shop.",
+        ]:
+            self.assertNotIn("body-hand-hair", ids(analyze(text)), text)
+
+    def test_fought_back_tears_and_single_tear(self):
+        for text in [
+            "She fought back tears at the podium.",
+            "He was holding back his tears.",
+            "I choked back the tears and kept walking.",
+            "A single tear rolled down her cheek.",
+            "A single tear slipped past her lashes.",
+        ]:
+            self.assertIn("body-tears", ids(analyze(text)), text)
+        for text in [
+            "They fought back at the bridge until dawn.",
+            "She held back the heavy velvet curtain.",
+            "There was a single tear in the jacket sleeve.",
+        ]:
+            self.assertNotIn("body-tears", ids(analyze(text)), text)

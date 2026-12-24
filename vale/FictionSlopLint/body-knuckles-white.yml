@@ -1,5 +1,5 @@
 extends: existence
-message: "White knuckles. Matched: %s. Try what the hand does with the object."
+message: "White knuckles, nails digging into palms, or hands balling into fists. Matched: %s. Try what the hand does with the object."
 link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
 level: warning
 ignorecase: true
@@ -8,3 +8,7 @@ tokens:
   - "\\bknuckles (?:turned|went|were|whitened|white|paled)\\b"
   - "\\bwhite[- ]knuckled\\b"
   - "\\buntil (?:his|her|their) knuckles\\b"
+  - "\\b(?:her|his|their|my) (?:finger)?nails (?:dug|bit|pressed|cut) into (?:her|his|their|my) palms?\\b"
+  - "\\b(?:digging|biting|pressing) (?:her|his|their|my) (?:finger)?nails into (?:her|his|their|my) palms?\\b"
+  - "\\b(?:her|his|their|my) hands (?:clenched|balled|curled) into (?:tight )?fists\\b"
+  - "\\b(?:her|his|their|my) fists clenched at (?:her|his|their|my) sides\\b"
