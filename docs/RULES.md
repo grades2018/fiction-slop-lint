@@ -38,7 +38,7 @@ Generated with `fiction-slop-lint --list-rules --markdown`. Severity: `error` fo
 | `llm-meta-narration` | llm-phrase | warn | pattern | Narrator addressing the reader or announcing the theme. |
 | `body-heartbeat` | body-cliche | warn | pattern | Heart pounding, racing or skipping. |
 | `body-breath-caught` | body-cliche | warn | pattern | Breath catching or hitching. |
-| `body-jaw` | body-cliche | warn | pattern | Clenched, tightened or ticking jaw. |
+| `body-jaw` | body-cliche | warn | pattern | Clenched, tightened, ticking or dropped jaw, or gritted teeth. |
 | `body-knuckles-white` | body-cliche | warn | pattern | White knuckles, nails digging into palms, or hands balling into fists. |
 | `body-stomach` | body-cliche | warn | pattern | Stomach dropping, churning or knotting, or a chest that tightens. |
 | `body-eyes-gesture` | body-cliche | warn | pattern | Narrowing, widening, flashing or rolling eyes. |
@@ -46,15 +46,15 @@ Generated with `fiction-slop-lint --list-rules --markdown`. Severity: `error` fo
 | `body-lips-smile` | body-cliche | warn | pattern | Lips curving, smile tugging. |
 | `body-hand-hair` | body-cliche | warn | pattern | Running a hand through hair or down the face. |
 | `body-throat-lump` | body-cliche | warn | pattern | Swallowing hard, lump in the throat. |
-| `body-chill-goosebumps` | body-cliche | warn | pattern | Goosebumps, chills, raised neck hairs. |
+| `body-chill-goosebumps` | body-cliche | warn | pattern | Goosebumps, chills, raised neck hairs, or blood running cold. |
 | `body-electric-touch` | body-cliche | warn | pattern | Touch that sends electricity, sparks or a jolt through a character. |
 | `body-tears` | body-cliche | warn | pattern | Tears pricking, welling or spilling. |
 | `body-tired-gestures` | body-cliche | info | pattern | Pinching the nose bridge, rubbing the temples. |
 | `body-time-stopped` | body-cliche | warn | pattern | Time slowing or the world falling away. |
 | `body-voice-quality` | body-cliche | info | pattern | Voice cracking, wavering, dropping, or a character who does not trust their voice. |
-| `body-silence` | body-cliche | warn | pattern | Silence stretching, hanging or settling. |
+| `body-silence` | body-cliche | warn | pattern | Silence stretching, hanging, settling, filling a room, or being broken. |
 | `body-hung-in-air` | body-cliche | warn | pattern | Words or tension hanging in the air. |
-| `body-shoulders-tense` | body-cliche | info | pattern | Shoulders tensing, sagging or squaring. |
+| `body-shoulders-tense` | body-cliche | info | pattern | Shoulders tensing, sagging, dropping, relaxing or squaring. |
 | `simile-cold-as-ice` | simile-cliche | warn | pattern | Stock temperature or colour simile. |
 | `simile-animal-stock` | simile-cliche | warn | pattern | Stock animal comparisons. |
 | `simile-quiet-as` | simile-cliche | info | pattern | Quiet-as-the-grave style simile. |

@@ -1,5 +1,5 @@
 extends: existence
-message: "Silence stretching, hanging or settling. Matched: %s. Describe what is audible in the quiet."
+message: "Silence stretching, hanging, settling, filling a room, or being broken. Matched: %s. Describe what is audible in the quiet."
 link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
 level: warning
 ignorecase: true
@@ -10,3 +10,6 @@ tokens:
   - "\\bthe silence between them\\b"
   - "\\bpregnant (?:pause|silence)\\b"
   - "\\bdeafening silence\\b"
+  - "\\bsilence (?:filled|fills|enveloped|envelops|engulfed|engulfs|blanketed|blankets|was broken|is broken)\\b"
+  - "\\b(?:room|crowd|house|kitchen) (?:fell|falls|went) (?:suddenly |completely |utterly )?(?:silent|quiet)\\b"
+  - "\\b(?:awkward|uncomfortable|heavy|uneasy|tense) silence\\b"

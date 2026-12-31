@@ -1,5 +1,5 @@
 extends: existence
-message: "Goosebumps, chills, raised neck hairs. Matched: %s. Cut or make it specific to the scene."
+message: "Goosebumps, chills, raised neck hairs, or blood running cold. Matched: %s. Cut or make it specific to the scene."
 link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
 level: warning
 ignorecase: true
@@ -9,3 +9,6 @@ tokens:
   - "\\bchill (?:ran|crept|raced|snaked|slithered|crawled) (?:down|up|through)\\b"
   - "\\bhairs? (?:on (?:the back of )?(?:his|her|my|their) (?:neck|arms?) )?(?:stood|rose|prickled)\\b"
   - "\\bskin (?:crawled|prickled|tingled)\\b"
+  - "\\b(?:his|her|their|my|your) blood (?:ran|runs|run|turned|turns|turn|went|goes|froze|freezes|freeze) (?:as )?(?:cold|icy|to ice)\\b"
+  - "\\b(?:his|her|their|my|your) blood (?:froze|freezes) in (?:his|her|their|my|your) veins\\b"
+  - "\\bblood[- ](?:curdling|freezing)\\b"

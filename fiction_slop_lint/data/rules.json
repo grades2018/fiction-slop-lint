@@ -750,12 +750,16 @@
    "category": "body-cliche",
    "severity": "warn",
    "type": "pattern",
-   "message": "Clenched, tightened or ticking jaw.",
+   "message": "Clenched, tightened, ticking or dropped jaw, or gritted teeth.",
    "patterns": [
     "\\bjaw (?:clenched|tightened|tensed|ticked|set|worked|flexed)\\b",
     "\\b(?:clenched|tightened|set|flexed|tensed|squared) (?:his|her|their) jaw\\b",
     "\\bmuscle (?:in|along|at) (?:his|her|their) jaw\\b",
-    "\\bmuscle (?:ticked|jumped|twitched|feathered|flexed|pulsed|throbbed|leapt|leaped|worked|tightened|clenched|spasmed|tensed) (?:in|along|at) (?:his|her|their) jaw\\b"
+    "\\bmuscle (?:ticked|jumped|twitched|feathered|flexed|pulsed|throbbed|leapt|leaped|worked|tightened|clenched|spasmed|tensed) (?:in|along|at) (?:his|her|their) jaw\\b",
+    "\\b(?:his|her|their|my|your) jaws? (?:dropped|drops|fell open|falls open|hung open)\\b",
+    "\\b(?:gritted|grits|grinding|ground|grinds) (?:his|her|their|my|your) teeth\\b",
+    "\\bthrough (?:(?:his|her|their|my|your) )?(?:gritted|clenched) teeth\\b",
+    "\\b(?:his|her|their|my|your) teeth (?:ground|gritted) together\\b"
    ],
    "examples": [
     "His jaw clenched.",
@@ -902,12 +906,15 @@
    "category": "body-cliche",
    "severity": "warn",
    "type": "pattern",
-   "message": "Goosebumps, chills, raised neck hairs.",
+   "message": "Goosebumps, chills, raised neck hairs, or blood running cold.",
    "patterns": [
     "\\bgoose ?(?:bumps|flesh|pimples)\\b",
     "\\bchill (?:ran|crept|raced|snaked|slithered|crawled) (?:down|up|through)\\b",
     "\\bhairs? (?:on (?:the back of )?(?:his|her|my|their) (?:neck|arms?) )?(?:stood|rose|prickled)\\b",
-    "\\bskin (?:crawled|prickled|tingled)\\b"
+    "\\bskin (?:crawled|prickled|tingled)\\b",
+    "\\b(?:his|her|their|my|your) blood (?:ran|runs|run|turned|turns|turn|went|goes|froze|freezes|freeze) (?:as )?(?:cold|icy|to ice)\\b",
+    "\\b(?:his|her|their|my|your) blood (?:froze|freezes) in (?:his|her|their|my|your) veins\\b",
+    "\\bblood[- ](?:curdling|freezing)\\b"
    ],
    "examples": [
     "Goosebumps rose on her arms.",
@@ -1017,13 +1024,16 @@
    "category": "body-cliche",
    "severity": "warn",
    "type": "pattern",
-   "message": "Silence stretching, hanging or settling.",
+   "message": "Silence stretching, hanging, settling, filling a room, or being broken.",
    "patterns": [
     "\\bsilence (?:stretched|hung|settled|fell|descended|lingered|thickened|pressed|reigned|stretched between)\\b",
     "\\ba beat of silence\\b",
     "\\bthe silence between them\\b",
     "\\bpregnant (?:pause|silence)\\b",
-    "\\bdeafening silence\\b"
+    "\\bdeafening silence\\b",
+    "\\bsilence (?:filled|fills|enveloped|envelops|engulfed|engulfs|blanketed|blankets|was broken|is broken)\\b",
+    "\\b(?:room|crowd|house|kitchen) (?:fell|falls|went) (?:suddenly |completely |utterly )?(?:silent|quiet)\\b",
+    "\\b(?:awkward|uncomfortable|heavy|uneasy|tense) silence\\b"
    ],
    "examples": [
     "Silence stretched between them.",
@@ -1052,11 +1062,14 @@
    "category": "body-cliche",
    "severity": "info",
    "type": "pattern",
-   "message": "Shoulders tensing, sagging or squaring.",
+   "message": "Shoulders tensing, sagging, dropping, relaxing or squaring.",
    "patterns": [
     "\\bshoulders (?:tensed|sagged|slumped|stiffened|squared|dropped|tightened|relaxed|shook|rose)\\b",
     "\\b(?:squared|straightened|hunched|shrugged) (?:his|her|their) shoulders\\b",
-    "\\btension (?:left|drained from|melted from) (?:his|her) (?:shoulders|body)\\b"
+    "\\btension (?:left|drained from|melted from) (?:his|her) (?:shoulders|body)\\b",
+    "\\b(?:felt|feel|feels|let|lets|letting|allowed) (?:his|her|their|my|your) shoulders (?:tense|tighten|sag|slump|stiffen|drop|relax|loosen)\\b",
+    "\\b(?:tense|tensing|relax|relaxing|tighten|tightening|drop|dropping) (?:his|her|their|my|your) shoulders\\b",
+    "\\b(?:his|her|their|my|your) shoulder muscles (?:tensed|tightened|relaxed|loosened)\\b"
    ],
    "examples": [
     "Her shoulders sagged.",

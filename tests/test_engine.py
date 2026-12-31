@@ -617,3 +617,28 @@ class NailsPalmsStrayHairSingleTearTests(unittest.TestCase):
             "There was a single tear in the jacket sleeve.",
         ]:
             self.assertNotIn("body-tears", ids(analyze(text)), text)
+
+class DroppedJawColdBloodSilenceShoulderTests(unittest.TestCase):
+    def test_body_jaw_extended(self):
+        for text in ['Her jaw dropped when she opened the envelope.', 'His jaw fell open at the sight of the ship.', 'She gritted her teeth and lifted the crate.', 'He answered through clenched teeth.', 'Grinding his teeth, he waited for the verdict.']:
+            self.assertIn('body-jaw', ids(analyze(text)), text)
+        for text in ['The plumber dropped her wrench beside the pipe.', 'The jaws of the vise closed around the wooden board.', 'She ground his coffee beans before breakfast.', 'The child brushed her teeth through the whole song.']:
+            self.assertNotIn('body-jaw', ids(analyze(text)), text)
+
+    def test_body_chill_goosebumps_extended(self):
+        for text in ['Her blood ran cold.', 'The scream made his blood turn to ice.', 'My blood froze in my veins.', 'A blood-curdling scream came from upstairs.']:
+            self.assertIn('body-chill-goosebumps', ids(analyze(text)), text)
+        for text in ['Her blood sample was stored in the cold room.', 'The nurse drew his blood and recorded the time.', 'Cold water ran through the basement pipes.', 'The soup curdled when he added lemon.']:
+            self.assertNotIn('body-chill-goosebumps', ids(analyze(text)), text)
+
+    def test_body_silence_extended(self):
+        for text in ['Silence filled the kitchen.', 'The silence was broken by the doorbell.', 'The crowd fell completely silent.', 'An awkward silence followed his question.']:
+            self.assertIn('body-silence', ids(analyze(text)), text)
+        for text in ['The guest filled the kitchen kettle.', 'The room felt warm after the fire started.', 'She preferred silence while reading the newspaper.', 'The silent film played on a sheet in the yard.', 'A heavy suitcase blocked the doorway.']:
+            self.assertNotIn('body-silence', ids(analyze(text)), text)
+
+    def test_body_shoulders_tense_extended(self):
+        for text in ['She felt her shoulders tense before the interview.', 'He let his shoulders drop.', 'Relaxing her shoulders, she sat down.', 'My shoulder muscles loosened in the warm water.']:
+            self.assertIn('body-shoulders-tense', ids(analyze(text)), text)
+        for text in ['She felt her shoulder bag slip off the chair.', 'He let his brother drop the parcel by the door.', 'Rain began to drop from the shoulders of the statue.', 'She brushed snow from her shoulders.']:
+            self.assertNotIn('body-shoulders-tense', ids(analyze(text)), text)

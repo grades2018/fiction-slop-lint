@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- `body-jaw` now also catches a dropped jaw ("her jaw dropped", "his jaw fell open") and gritted or clenched teeth ("she gritted her teeth", "through clenched teeth"). Dropped wrenches, the jaws of a vise, and grinding coffee stay clean. Rule count unchanged at 99.
+
+- `body-chill-goosebumps` now also catches blood running cold or turning to ice and blood-curdling sounds. Stored blood samples and cold running water stay clean. Rule count unchanged at 99.
+
+- `body-silence` now also catches silence filling a room or being broken, heavy or awkward silence, and a room or crowd falling silent. Choosing silence for reading and silent films stay clean. Rule count unchanged at 99.
+
+- `body-shoulders-tense` now also catches base and participle forms such as "she felt her shoulders tense", "he let his shoulders drop" and "relaxing her shoulders". Brushing snow from shoulders and slipping shoulder bags stay clean. Rule count unchanged at 99.
+
 - `body-knuckles-white` now also catches nails digging/biting into palms ("her nails dug into her palms", "digging her nails into her palms") and hands balling/clenching into fists ("his hands balled into tight fists", "her fists clenched at her sides"). Driving nails into wood, palm trees, and gripping a rope stay clean. Rule count unchanged at 99.
 
 - `body-hand-hair` now also catches "tucked/tucking a stray lock/strand/curl of hair" variants. Tucking a blanket and a stray dog stay clean. Rule count unchanged at 99.

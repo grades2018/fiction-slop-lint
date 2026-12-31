@@ -178,8 +178,8 @@
     {
       "id": "body-jaw",
       "category": "body-cliche",
-      "patterns": 4,
-      "of": 4
+      "patterns": 8,
+      "of": 8
     },
     {
       "id": "body-knuckles-white",
@@ -220,8 +220,8 @@
     {
       "id": "body-chill-goosebumps",
       "category": "body-cliche",
-      "patterns": 4,
-      "of": 4
+      "patterns": 7,
+      "of": 7
     },
     {
       "id": "body-tears",
@@ -250,8 +250,8 @@
     {
       "id": "body-silence",
       "category": "body-cliche",
-      "patterns": 5,
-      "of": 5
+      "patterns": 8,
+      "of": 8
     },
     {
       "id": "body-hung-in-air",
@@ -262,8 +262,8 @@
     {
       "id": "body-shoulders-tense",
       "category": "body-cliche",
-      "patterns": 3,
-      "of": 3
+      "patterns": 6,
+      "of": 6
     },
     {
       "id": "simile-cold-as-ice",

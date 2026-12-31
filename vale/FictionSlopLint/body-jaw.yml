@@ -1,5 +1,5 @@
 extends: existence
-message: "Clenched, tightened or ticking jaw. Matched: %s. A very common beat. Show anger in a choice."
+message: "Clenched, tightened, ticking or dropped jaw, or gritted teeth. Matched: %s. A very common beat. Show anger in a choice."
 link: https://github.com/grades2018/fiction-slop-lint/blob/main/docs/RULES.md
 level: warning
 ignorecase: true
@@ -9,3 +9,7 @@ tokens:
   - "\\b(?:clenched|tightened|set|flexed|tensed|squared) (?:his|her|their) jaw\\b"
   - "\\bmuscle (?:in|along|at) (?:his|her|their) jaw\\b"
   - "\\bmuscle (?:ticked|jumped|twitched|feathered|flexed|pulsed|throbbed|leapt|leaped|worked|tightened|clenched|spasmed|tensed) (?:in|along|at) (?:his|her|their) jaw\\b"
+  - "\\b(?:his|her|their|my|your) jaws? (?:dropped|drops|fell open|falls open|hung open)\\b"
+  - "\\b(?:gritted|grits|grinding|ground|grinds) (?:his|her|their|my|your) teeth\\b"
+  - "\\bthrough (?:(?:his|her|their|my|your) )?(?:gritted|clenched) teeth\\b"
+  - "\\b(?:his|her|their|my|your) teeth (?:ground|gritted) together\\b"
